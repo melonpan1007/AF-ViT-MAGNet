@@ -57,15 +57,65 @@ docs/loss_curves.png: Loss convergence curves across all 9 benchmarked architect
 docs/performance_chart.png: Comparative bar chart (Accuracy, Precision, Recall, F1-Score)[cite: 3].
 
 ## 🛠️ Technologies
-Python
 
-PyTorch
+### Programming
+- Python
 
-Torchvision
+### Deep Learning
+- PyTorch
+- Torchvision
+- timm (PyTorch Image Models)
 
-Scikit-Learn
+### Computer Vision & Image Processing
+- OpenCV
+- NumPy
+- Pillow (PIL)
+- Matplotlib
 
-Seaborn & Matplotlib
+### Machine Learning & Data Analysis
+- scikit-learn
+- Pandas
+
+### Deep Learning Models
+- CNN
+- ResNet50
+- EfficientNet-B3
+- ConvNeXt-Tiny
+- Swin-Tiny
+- DeiT-Tiny
+- MLP-Mixer
+- Vision Transformer (ViT-B/16)
+- AF-ViT-MAGNet
+
+### Medical Image Processing
+- Mammography Image Analysis
+- Breast Cancer Classification
+- Medical Image Analysis
+- BI-RADS-aligned Classification
+- MLO/CC Mammogram Processing
+
+### Annotation & Dataset Preparation
+- Mini-DDSM
+- Dataset Curation
+- Patient-wise Dataset Splitting
+- Image Label Processing
+
+### Image Processing Techniques
+- Image Resizing
+- Image Normalization
+- Data Augmentation
+- Pectoral Mask-guided Processing
+- Patch Extraction
+- Feature Visualization
+- Attention Visualization
+- Grad-CAM
+
+### Development Tools
+- Kaggle Notebooks
+- Jupyter Notebook
+- NVIDIA GPU
+- Git
+- GitHub
 
 ## 📜 Citation
 
